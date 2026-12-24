@@ -11,6 +11,22 @@
   "mp3": "giong/chon.mp3",
   "hash": "a23aae1cb5bf"
  },
+ "dap-0": {
+  "mp3": "giong/dap-0.mp3",
+  "hash": "1506a3fb433d"
+ },
+ "dap-1": {
+  "mp3": "giong/dap-1.mp3",
+  "hash": "b2f087810e2a"
+ },
+ "dap-2": {
+  "mp3": "giong/dap-2.mp3",
+  "hash": "5b390697d946"
+ },
+ "dap-3": {
+  "mp3": "giong/dap-3.mp3",
+  "hash": "f8147eceff96"
+ },
  "do": {
   "mp3": "giong/do.mp3",
   "hash": "7e281c93c174"
@@ -187,6 +203,18 @@
   "mp3": "giong/mon/nozzle-venturi.mp3",
   "hash": "ced290452e75"
  },
+ "nen-do": {
+  "mp3": "giong/nen-do.mp3",
+  "hash": "7c851774d618"
+ },
+ "nen-e10": {
+  "mp3": "giong/nen-e10.mp3",
+  "hash": "e942eb3281e2"
+ },
+ "nen-e5": {
+  "mp3": "giong/nen-e5.mp3",
+  "hash": "d5fe31fffdea"
+ },
  "nhien-lieu": {
   "mp3": "giong/nhien-lieu.mp3",
   "hash": "b27140db8e9d"
@@ -202,6 +230,26 @@
  "sai": {
   "mp3": "giong/sai.mp3",
   "hash": "48f5973bf810"
+ },
+ "tang-0": {
+  "mp3": "giong/tang-0.mp3",
+  "hash": "2b8fd73d44b9"
+ },
+ "tang-1": {
+  "mp3": "giong/tang-1.mp3",
+  "hash": "faa7ce2866ce"
+ },
+ "tang-2": {
+  "mp3": "giong/tang-2.mp3",
+  "hash": "09ed879e86fb"
+ },
+ "tang-3": {
+  "mp3": "giong/tang-3.mp3",
+  "hash": "668015b92347"
+ },
+ "tang-4": {
+  "mp3": "giong/tang-4.mp3",
+  "hash": "be5ae8df3730"
  },
  "thap": {
   "mp3": "giong/thap.mp3",
