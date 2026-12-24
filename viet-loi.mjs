@@ -9,6 +9,7 @@ const LOI = {
   "voi-ra": { doc: "Mười tám món, không món nào thừa. Bạn bấm vào một món để cầm lên xem." },
   "ong": { doc: "Bây giờ chúng ta chui vào miệng vòi, lội ngược dòng xăng xuống lòng đất." },
   "be": { doc: "Cái bể này nằm ngay dưới chân bạn mỗi lần ghé trạm. Ba ngăn chứa ba loại nhiên liệu, không trộn vào nhau. Ống to để xe bồn nhập hàng, ống nhỏ để hút lên trụ bơm." },
+  "chon": { doc: "Vì sao phải chôn bể xuống đất? Vì dưới này nhiệt độ ổn định, xăng ít bay hơi. Nằm sâu cũng tránh được va chạm, nắng và lửa, mà phía trên xe vẫn ra vào thoải mái." },
   "nhien-lieu": { doc: "Phóng to khoảng một trăm triệu lần thì xăng trông như thế này. Khi cháy, các phân tử này kết hợp với ô xy và tỏa nhiệt. Chính hơi nóng đó đẩy xe bạn chạy.", phude: "Phóng to khoảng một trăm triệu lần thì xăng trông như thế này. Khi cháy, các phân tử này kết hợp với oxy và tỏa nhiệt. Chính hơi nóng đó đẩy xe bạn chạy." },
   "e10": { doc: "Loại này rất lì. Bị nén mạnh nó cũng không tự cháy sớm, và đó đúng là điều máy xăng cần." },
   "e5": { doc: "Viên màu đỏ là ô xy. Phân tử cồn nhỏ hơn hẳn hai loại kia, và nó được làm ra từ cây trồng.", phude: "Viên màu đỏ là oxy. Phân tử cồn nhỏ hơn hẳn hai loại kia, và nó được làm ra từ cây trồng." },
