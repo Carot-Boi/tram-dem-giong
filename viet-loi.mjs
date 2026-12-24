@@ -20,6 +20,18 @@ const LOI = {
   "dung-sai": { doc: "Nghỉ chân một lát nhé. Quán sửa xe đóng cửa rồi, bạn cầm đèn pin soi quanh giúp tôi. Tiện thể, tôi đố bạn vài câu." },
   "dung": { doc: "Đúng rồi! Quán sáng thêm một chút rồi đấy." },
   "sai": { doc: "Chưa phải đâu, nhưng nhiều người cũng tưởng như bạn." },
+  "nen-e10": { doc: "Tôi nén thử xăng nhé. Ép lại, các phân tử chen sát nhau và nóng lên, mà vẫn chưa cháy. Phải có tia lửa bu gi thì nó mới bùng lên." },
+  "nen-e5": { doc: "Tôi nén thử cồn nhé. Ép lại, nóng lên, mà nó vẫn chưa cháy. Cũng phải chờ tia lửa bu gi thì nó mới bùng lên." },
+  "nen-do": { doc: "Tôi nén thử dầu đi ê zen nhé. Ép lại, nóng dần lên, và nó tự bốc cháy, chẳng cần tia lửa nào." },
+  "tang-0": { doc: "Cặn nặng, trên ba trăm năm mươi độ. Nó ở lại đáy tháp, dùng làm nhựa đường, dầu ma dút, hoặc đem chế biến tiếp." },
+  "tang-1": { doc: "Dầu đi ê zen, từ hai trăm đến ba trăm năm mươi độ. Dùng cho xe tải, tàu thuyền và máy phát điện." },
+  "tang-2": { doc: "Dầu hỏa, từ một trăm năm mươi đến hai trăm bảy mươi lăm độ. Phần lớn trở thành nhiên liệu cho máy bay phản lực." },
+  "tang-3": { doc: "Xăng, từ bốn mươi đến hai trăm độ. Còn phải xử lý và pha trộn thêm mới đủ chuẩn để đổ vào xe." },
+  "tang-4": { doc: "Khí hóa lỏng, dưới hai mươi độ. Nhẹ nhất, bay lên tới đỉnh tháp. Đây là loại ga trong bình nấu ăn." },
+  "dap-0": { doc: "Bể nằm dưới đất nên nhiệt độ xăng gần như không đổi trong ngày. Đổ sáng hay đổ trưa cũng vậy thôi, chênh lệch không đáng kể." },
+  "dap-1": { doc: "Xăng lỏng phải bay hơi và trộn với không khí thì mới cháy được. Vì vậy trạm xăng rất để ý tới hơi xăng và tia lửa." },
+  "dap-2": { doc: "Viện Thiết bị Dầu khí Mỹ không ghi nhận vụ cháy nào do điện thoại. Tĩnh điện mới đáng lo hơn. Dù vậy, bạn vẫn nên làm theo biển báo tại trạm." },
+  "dap-3": { doc: "Chỉ số này chỉ cho biết xăng chịu nén tốt tới đâu, không phải xăng mạnh hơn. Bạn cứ dùng đúng loại mà nhà sản xuất xe khuyên là đủ." },
   "binh-minh": { doc: "Trời sáng rồi. Hóa đơn của bạn đây, không đồng. Cảm ơn bạn đã đi cùng tôi suốt đêm. Đi đường cẩn thận nhé." }
 };
 // Từng món rã ra: lấy tên và chữ trong ../src/viewer.js, chỉ đổi vài từ máy khó đọc.
