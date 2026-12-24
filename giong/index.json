@@ -31,6 +31,158 @@
   "mp3": "giong/e5.mp3",
   "hash": "d4821b23ef22"
  },
+ "mon/engine-barrel": {
+  "mp3": "giong/mon/engine-barrel.mp3",
+  "hash": "55b952eef798"
+ },
+ "mon/engine-cam": {
+  "mp3": "giong/mon/engine-cam.mp3",
+  "hash": "995fe3f6c7e8"
+ },
+ "mon/engine-carb": {
+  "mp3": "giong/mon/engine-carb.mp3",
+  "hash": "9eb86b88050a"
+ },
+ "mon/engine-caseA": {
+  "mp3": "giong/mon/engine-caseA.mp3",
+  "hash": "5f919eae8e0f"
+ },
+ "mon/engine-caseB": {
+  "mp3": "giong/mon/engine-caseB.mp3",
+  "hash": "768e9475e846"
+ },
+ "mon/engine-chain": {
+  "mp3": "giong/mon/engine-chain.mp3",
+  "hash": "f3af0714b6f6"
+ },
+ "mon/engine-clutch": {
+  "mp3": "giong/mon/engine-clutch.mp3",
+  "hash": "aedb4706448f"
+ },
+ "mon/engine-cover": {
+  "mp3": "giong/mon/engine-cover.mp3",
+  "hash": "9c795fff3c68"
+ },
+ "mon/engine-coverA": {
+  "mp3": "giong/mon/engine-coverA.mp3",
+  "hash": "f9cb3ca91c02"
+ },
+ "mon/engine-coverB": {
+  "mp3": "giong/mon/engine-coverB.mp3",
+  "hash": "a22d8fe414d0"
+ },
+ "mon/engine-crank": {
+  "mp3": "giong/mon/engine-crank.mp3",
+  "hash": "e0d634717ce3"
+ },
+ "mon/engine-exhaust": {
+  "mp3": "giong/mon/engine-exhaust.mp3",
+  "hash": "e90d2719169a"
+ },
+ "mon/engine-flywheel": {
+  "mp3": "giong/mon/engine-flywheel.mp3",
+  "hash": "4f3779bc4711"
+ },
+ "mon/engine-gasket": {
+  "mp3": "giong/mon/engine-gasket.mp3",
+  "hash": "09bc5b819fb4"
+ },
+ "mon/engine-head": {
+  "mp3": "giong/mon/engine-head.mp3",
+  "hash": "0da613d4058d"
+ },
+ "mon/engine-piston": {
+  "mp3": "giong/mon/engine-piston.mp3",
+  "hash": "d26ec5ec6449"
+ },
+ "mon/engine-plug": {
+  "mp3": "giong/mon/engine-plug.mp3",
+  "hash": "6fa5b66db65b"
+ },
+ "mon/engine-rod": {
+  "mp3": "giong/mon/engine-rod.mp3",
+  "hash": "4e5b3672d7e6"
+ },
+ "mon/engine-valveI": {
+  "mp3": "giong/mon/engine-valveI.mp3",
+  "hash": "4bd38c0746e7"
+ },
+ "mon/engine-valveO": {
+  "mp3": "giong/mon/engine-valveO.mp3",
+  "hash": "0ac92571fc47"
+ },
+ "mon/nozzle-body": {
+  "mp3": "giong/mon/nozzle-body.mp3",
+  "hash": "a1e176911bab"
+ },
+ "mon/nozzle-cap": {
+  "mp3": "giong/mon/nozzle-cap.mp3",
+  "hash": "40d6443ef8d9"
+ },
+ "mon/nozzle-capF": {
+  "mp3": "giong/mon/nozzle-capF.mp3",
+  "hash": "4f8fafc2d1c7"
+ },
+ "mon/nozzle-guard": {
+  "mp3": "giong/mon/nozzle-guard.mp3",
+  "hash": "bfa416ffe731"
+ },
+ "mon/nozzle-hose": {
+  "mp3": "giong/mon/nozzle-hose.mp3",
+  "hash": "17cea994e596"
+ },
+ "mon/nozzle-latch": {
+  "mp3": "giong/mon/nozzle-latch.mp3",
+  "hash": "7d9712c6b604"
+ },
+ "mon/nozzle-lever": {
+  "mp3": "giong/mon/nozzle-lever.mp3",
+  "hash": "cb2ececbe59e"
+ },
+ "mon/nozzle-membrane": {
+  "mp3": "giong/mon/nozzle-membrane.mp3",
+  "hash": "a3cfd922655c"
+ },
+ "mon/nozzle-nut": {
+  "mp3": "giong/mon/nozzle-nut.mp3",
+  "hash": "d4ee6d565b9f"
+ },
+ "mon/nozzle-sense": {
+  "mp3": "giong/mon/nozzle-sense.mp3",
+  "hash": "fdf807784ed7"
+ },
+ "mon/nozzle-sleeve": {
+  "mp3": "giong/mon/nozzle-sleeve.mp3",
+  "hash": "c6e093c9a4b3"
+ },
+ "mon/nozzle-splash": {
+  "mp3": "giong/mon/nozzle-splash.mp3",
+  "hash": "603d4f3e2164"
+ },
+ "mon/nozzle-spout": {
+  "mp3": "giong/mon/nozzle-spout.mp3",
+  "hash": "0f3e86e1261f"
+ },
+ "mon/nozzle-spring": {
+  "mp3": "giong/mon/nozzle-spring.mp3",
+  "hash": "dca848b1cf22"
+ },
+ "mon/nozzle-springF": {
+  "mp3": "giong/mon/nozzle-springF.mp3",
+  "hash": "17a3367dd3a8"
+ },
+ "mon/nozzle-swivel": {
+  "mp3": "giong/mon/nozzle-swivel.mp3",
+  "hash": "c9032f7997ce"
+ },
+ "mon/nozzle-valve": {
+  "mp3": "giong/mon/nozzle-valve.mp3",
+  "hash": "5e92e0bc9a2b"
+ },
+ "mon/nozzle-venturi": {
+  "mp3": "giong/mon/nozzle-venturi.mp3",
+  "hash": "ced290452e75"
+ },
  "nhien-lieu": {
   "mp3": "giong/nhien-lieu.mp3",
   "hash": "813b3a7b6221"
