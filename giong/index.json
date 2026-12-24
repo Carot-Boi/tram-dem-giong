@@ -13,7 +13,7 @@
  },
  "do": {
   "mp3": "giong/do.mp3",
-  "hash": "e9bf35050c07"
+  "hash": "7e281c93c174"
  },
  "dong-co": {
   "mp3": "giong/dong-co.mp3",
@@ -29,11 +29,11 @@
  },
  "e10": {
   "mp3": "giong/e10.mp3",
-  "hash": "fb35453da817"
+  "hash": "6d32f516da2f"
  },
  "e5": {
   "mp3": "giong/e5.mp3",
-  "hash": "d4821b23ef22"
+  "hash": "ee6522c31f28"
  },
  "mon/engine-barrel": {
   "mp3": "giong/mon/engine-barrel.mp3",
@@ -189,7 +189,7 @@
  },
  "nhien-lieu": {
   "mp3": "giong/nhien-lieu.mp3",
-  "hash": "813b3a7b6221"
+  "hash": "b27140db8e9d"
  },
  "no-may": {
   "mp3": "giong/no-may.mp3",
