@@ -1,0 +1,74 @@
+{
+ "be": {
+  "mp3": "giong/be.mp3",
+  "hash": "648ca684c0e0"
+ },
+ "binh-minh": {
+  "mp3": "giong/binh-minh.mp3",
+  "hash": "a64054546bbc"
+ },
+ "do": {
+  "mp3": "giong/do.mp3",
+  "hash": "e9bf35050c07"
+ },
+ "dong-co": {
+  "mp3": "giong/dong-co.mp3",
+  "hash": "a423614e7063"
+ },
+ "dung-sai": {
+  "mp3": "giong/dung-sai.mp3",
+  "hash": "a38a74460d37"
+ },
+ "dung": {
+  "mp3": "giong/dung.mp3",
+  "hash": "3acdf823eaf8"
+ },
+ "e10": {
+  "mp3": "giong/e10.mp3",
+  "hash": "fb35453da817"
+ },
+ "e5": {
+  "mp3": "giong/e5.mp3",
+  "hash": "d4821b23ef22"
+ },
+ "nhien-lieu": {
+  "mp3": "giong/nhien-lieu.mp3",
+  "hash": "813b3a7b6221"
+ },
+ "no-may": {
+  "mp3": "giong/no-may.mp3",
+  "hash": "3418d9913fae"
+ },
+ "ong": {
+  "mp3": "giong/ong.mp3",
+  "hash": "3b61a78b971f"
+ },
+ "sai": {
+  "mp3": "giong/sai.mp3",
+  "hash": "48f5973bf810"
+ },
+ "thap": {
+  "mp3": "giong/thap.mp3",
+  "hash": "7f4201751688"
+ },
+ "tram": {
+  "mp3": "giong/tram.mp3",
+  "hash": "96dbf9c4ba0a"
+ },
+ "voi-bom": {
+  "mp3": "giong/voi-bom.mp3",
+  "hash": "335b9fce4c90"
+ },
+ "voi-day": {
+  "mp3": "giong/voi-day.mp3",
+  "hash": "f4d43ef5bef7"
+ },
+ "voi-ra": {
+  "mp3": "giong/voi-ra.mp3",
+  "hash": "ca15caf5962b"
+ },
+ "voi": {
+  "mp3": "giong/voi.mp3",
+  "hash": "7feaba36eda4"
+ }
+}
