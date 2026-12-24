@@ -21,7 +21,14 @@ const LOI = {
   "sai": { doc: "Chưa phải đâu, nhưng nhiều người cũng tưởng như bạn." },
   "binh-minh": { doc: "Trời sáng rồi. Hóa đơn của bạn đây, không đồng. Cảm ơn bạn đã đi cùng tôi suốt đêm. Đi đường cẩn thận nhé." }
 };
-fs.mkdirSync("loi-doc", { recursive: true });
-for (const [id, v] of Object.entries(LOI)) { const f = `loi-doc/${id}.txt`, t = v.doc + "\n"; if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) fs.writeFileSync(f, t); }
+// Từng món rã ra: lấy tên và chữ trong ../src/viewer.js, chỉ đổi vài từ máy khó đọc.
+const DOC = [["1 mm", "một mi li mét"], ["Venturi", "ven tu ri"], ["Bugi", "Bu gi"], ["bugi", "bu gi"]], MON = {};
+const ma = fs.readFileSync("../src/viewer.js", "utf8");
+for (const [ten, model] of [["NOZZLE", "nozzle"], ["ENGINE", "engine"]]) {
+  const khoi = ma.match(new RegExp(`const ${ten} = \\[([\\s\\S]*?)\\n\\];`))[1];
+  for (const [, id, name, text] of khoi.matchAll(/\["(\w+)", "([^"]+)", "([^"]+)"/g)) MON[`mon/${model}-${id}`] = { doc: DOC.reduce((s, [a, b]) => s.replaceAll(a, b), `${name}. ${text}`) };
+}
+fs.mkdirSync("loi-doc/mon", { recursive: true });
+for (const [id, v] of Object.entries({ ...LOI, ...MON })) { const f = `loi-doc/${id}.txt`, t = v.doc + "\n"; if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) fs.writeFileSync(f, t); }
 fs.writeFileSync("../src/loi.json", JSON.stringify(Object.fromEntries(Object.entries(LOI).map(([k, v]) => [k, v.phude || v.doc])), null, 1));
-console.log(Object.keys(LOI).length, "đoạn,", Object.values(LOI).reduce((n, v) => n + v.doc.length, 0), "chữ cái");
+console.log(Object.keys(LOI).length, "đoạn,", Object.keys(MON).length, "món,", Object.values({ ...LOI, ...MON }).reduce((n, v) => n + v.doc.length, 0), "chữ cái");

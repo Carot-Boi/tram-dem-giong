@@ -15,6 +15,10 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        phan: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v5
         with:
@@ -24,7 +28,10 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper
       - run: python kiem_tra.py
+        env:
+          PHAN: ${{ matrix.phan }}
+          TONG: 4
       - uses: actions/upload-artifact@v4
         with:
-          name: kiem-tra
+          name: kiem-tra-${{ matrix.phan }}
           path: giong/kiem-tra.json
