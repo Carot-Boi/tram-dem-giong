@@ -51,6 +51,10 @@
   "mp3": "giong/e5.mp3",
   "hash": "ee6522c31f28"
  },
+ "hut": {
+  "mp3": "giong/hut.mp3",
+  "hash": "38a588b56e1a"
+ },
  "mon/engine-barrel": {
   "mp3": "giong/mon/engine-barrel.mp3",
   "hash": "55b952eef798"
@@ -214,6 +218,10 @@
  "nen-e5": {
   "mp3": "giong/nen-e5.mp3",
   "hash": "d5fe31fffdea"
+ },
+ "nhap": {
+  "mp3": "giong/nhap.mp3",
+  "hash": "29006fbfc14c"
  },
  "nhien-lieu": {
   "mp3": "giong/nhien-lieu.mp3",
