@@ -1,0 +1,27 @@
+// Lời đọc của Trạm Đêm. Sửa ở đây rồi chạy: node viet-loi.mjs  (ghi loi-doc/*.txt và ../src/loi.json)
+// doc: chữ cho máy đọc (viết số và chữ tắt thành tiếng). phude: chữ hiện trên trang, bỏ trống thì dùng luôn doc.
+import fs from "node:fs";
+const LOI = {
+  "tram": { doc: "Chào mừng bạn đến Trạm Đêm. Nửa đêm, trời mưa, cả trạm chỉ còn hai chúng ta. Đi nào, tôi cho bạn xem thứ bạn vẫn đổ vào xe mà chưa từng nhìn kỹ." },
+  "voi": { doc: "Đây là cái vòi bạn vẫn thấy ở trạm. Bên trong nó không có con chíp nào, chỉ có lò xo, màng cao su và ba viên bi. Bạn giữ nút bơm thử xem." },
+  "voi-bom": { doc: "Van mở rồi, xăng đang chảy. Bạn để ý đầu vòi nhé." },
+  "voi-day": { doc: "Đấy, nó tự ngắt. Lần sau đi đổ xăng, nghe tiếng tách thì đừng bóp thêm nữa, kẻo xăng trào ra ngoài." },
+  "voi-ra": { doc: "Mười tám món, không món nào thừa. Bạn bấm vào một món để cầm lên xem." },
+  "ong": { doc: "Bây giờ chúng ta chui vào miệng vòi, lội ngược dòng xăng xuống lòng đất." },
+  "be": { doc: "Cái bể này nằm ngay dưới chân bạn mỗi lần ghé trạm. Ba ngăn chứa ba loại nhiên liệu, không trộn vào nhau. Ống to để xe bồn nhập hàng, ống nhỏ để hút lên trụ bơm." },
+  "nhien-lieu": { doc: "Phóng to khoảng một trăm triệu lần thì xăng trông như thế này. Khi cháy, các phân tử này kết hợp với ô xy và tỏa nhiệt. Chính hơi nóng đó đẩy xe bạn chạy.", phude: "Phóng to khoảng một trăm triệu lần thì xăng trông như thế này. Khi cháy, các phân tử này kết hợp với oxy và tỏa nhiệt. Chính hơi nóng đó đẩy xe bạn chạy." },
+  "e10": { doc: "Loại này rất lì. Bị nén mạnh nó cũng không tự cháy sớm, và đó đúng là điều máy xăng cần." },
+  "e5": { doc: "Viên màu đỏ là ô xy. Phân tử cồn nhỏ hơn hẳn hai loại kia, và nó được làm ra từ cây trồng.", phude: "Viên màu đỏ là oxy. Phân tử cồn nhỏ hơn hẳn hai loại kia, và nó được làm ra từ cây trồng." },
+  "do": { doc: "Dài ngoằng như con rết. Mạch thẳng và dài thì dễ tự cháy khi bị nén, nên máy dầu chẳng cần tia lửa." },
+  "thap": { doc: "Dầu thô từ dưới mỏ lên thì chưa dùng được ngay. Người ta nung nóng nó, cho bay hơi, rồi để nguội dần theo từng tầng. Cùng một mẻ dầu mà ra được cả ga nấu ăn lẫn nhựa đường.", phude: "Dầu thô từ dưới mỏ lên thì chưa dùng được ngay. Người ta nung nóng nó, cho bay hơi, rồi để nguội dần theo từng tầng. Cùng một mẻ dầu mà ra được cả gas nấu ăn lẫn nhựa đường." },
+  "dong-co": { doc: "Còn đây là nơi xăng kết thúc hành trình. Hai mươi món khớp với nhau từng chút một. Bạn cuộn thêm, nó sẽ tự rã ra cho xem." },
+  "no-may": { doc: "Máy nổ rồi. Hút, nén, nổ, xả. Bốn nhịp mới có một nhịp sinh ra sức kéo. Bạn thử kéo tay ga đi." },
+  "dung-sai": { doc: "Nghỉ chân một lát nhé. Quán sửa xe đóng cửa rồi, bạn cầm đèn pin soi quanh giúp tôi. Tiện thể, tôi đố bạn vài câu." },
+  "dung": { doc: "Đúng rồi! Quán sáng thêm một chút rồi đấy." },
+  "sai": { doc: "Chưa phải đâu, nhưng nhiều người cũng tưởng như bạn." },
+  "binh-minh": { doc: "Trời sáng rồi. Hóa đơn của bạn đây, không đồng. Cảm ơn bạn đã đi cùng tôi suốt đêm. Đi đường cẩn thận nhé." }
+};
+fs.mkdirSync("loi-doc", { recursive: true });
+for (const [id, v] of Object.entries(LOI)) { const f = `loi-doc/${id}.txt`, t = v.doc + "\n"; if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== t) fs.writeFileSync(f, t); }
+fs.writeFileSync("../src/loi.json", JSON.stringify(Object.fromEntries(Object.entries(LOI).map(([k, v]) => [k, v.phude || v.doc])), null, 1));
+console.log(Object.keys(LOI).length, "đoạn,", Object.values(LOI).reduce((n, v) => n + v.doc.length, 0), "chữ cái");
