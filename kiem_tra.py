@@ -5,6 +5,8 @@ import re
 import subprocess
 from pathlib import Path
 
+import numpy as np
+
 from faster_whisper import WhisperModel
 
 chuan = lambda s: re.sub(r"[^\w\s]", " ", s.lower()).split()
@@ -12,7 +14,7 @@ may = WhisperModel("medium", device="cpu", compute_type="int8")
 ra = {}
 for f in sorted(Path("giong").glob("*.mp3")):
     goc = Path("loi-doc", f.stem + ".txt").read_text(encoding="utf-8").strip()
-    seg, info = may.transcribe(str(f), language="vi", beam_size=5, condition_on_previous_text=False)
+    seg, info = may.transcribe(np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32), language="vi", beam_size=5, condition_on_previous_text=False)
     nghe = " ".join(s.text.strip() for s in seg)
     a, b = chuan(goc), chuan(nghe)
     khac = [f"{' '.join(a[i1:i2])} -> {' '.join(b[j1:j2])}" for t, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b).get_opcodes() if t != "equal"]
