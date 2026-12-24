@@ -3,9 +3,9 @@
 import fs from "node:fs";
 const LOI = {
   "tram": { doc: "Chào mừng bạn đến Trạm Đêm. Nửa đêm, trời mưa, cả trạm chỉ còn hai chúng ta. Đi nào, tôi cho bạn xem thứ bạn vẫn đổ vào xe mà chưa từng nhìn kỹ." },
-  "voi": { doc: "Đây là cái vòi bạn vẫn thấy ở trạm. Bên trong nó không có con chíp nào, chỉ có lò xo, màng cao su và ba viên bi. Bạn giữ nút bơm thử xem." },
+  "voi": { doc: "Đây là vòi bơm mà bạn vẫn thấy ở cây xăng. Bên trong không hề có máy tính, chỉ có lò xo, một tấm màng cao su, và ba viên bi nhỏ. Bạn giữ nút bơm thử xem." },
   "voi-bom": { doc: "Van mở rồi, xăng đang chảy. Bạn để ý đầu vòi nhé." },
-  "voi-day": { doc: "Đấy, nó tự ngắt. Lần sau đi đổ xăng, nghe tiếng tách thì đừng bóp thêm nữa, kẻo xăng trào ra ngoài." },
+  "voi-day": { doc: "Đấy, nó tự ngắt rồi. Lần sau đi đổ xăng, vòi đã tự ngắt thì bạn đừng bóp thêm nữa, vì xăng có thể tràn ra ngoài." },
   "voi-ra": { doc: "Mười tám món, không món nào thừa. Bạn bấm vào một món để cầm lên xem." },
   "ong": { doc: "Bây giờ chúng ta chui vào miệng vòi, lội ngược dòng xăng xuống lòng đất." },
   "be": { doc: "Cái bể này nằm ngay dưới chân bạn mỗi lần ghé trạm. Ba ngăn chứa ba loại nhiên liệu, không trộn vào nhau. Ống to để xe bồn nhập hàng, ống nhỏ để hút lên trụ bơm." },
