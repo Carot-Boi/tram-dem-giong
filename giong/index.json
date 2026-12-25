@@ -87,13 +87,25 @@
   "mp3": "giong/hut.mp3",
   "hash": "38a588b56e1a"
  },
- "ket-du": {
-  "mp3": "giong/ket-du.mp3",
-  "hash": "f7715a3801a7"
+ "ket-0": {
+  "mp3": "giong/ket-0.mp3",
+  "hash": "2245397b535c"
  },
- "ket-thieu": {
-  "mp3": "giong/ket-thieu.mp3",
-  "hash": "31aad4a2a0ab"
+ "ket-1": {
+  "mp3": "giong/ket-1.mp3",
+  "hash": "0b8af672ccc9"
+ },
+ "ket-2": {
+  "mp3": "giong/ket-2.mp3",
+  "hash": "b859c75e48df"
+ },
+ "ket-3": {
+  "mp3": "giong/ket-3.mp3",
+  "hash": "c0cf350cdc7f"
+ },
+ "ket-4": {
+  "mp3": "giong/ket-4.mp3",
+  "hash": "684ba7b8d9a5"
  },
  "moi-no": {
   "mp3": "giong/moi-no.mp3",
